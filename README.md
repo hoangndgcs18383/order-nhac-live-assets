@@ -1,6 +1,11 @@
-# Order Nhac LIVE — Cloud Birthday Assets
+# Order Nhac LIVE · Phim vào phòng
 
-Kho tài nguyên hình ảnh cho hiệu ứng chúc mừng sinh nhật của Order Nhac LIVE (tải & lưu cache cục bộ theo nhu cầu qua jsDelivr CDN).
+Kho phim chào VIP vào phòng của Order Nhac LIVE. Tool tự tải gói còn thiếu về máy rồi kiểm tra SHA-256 trước khi chiếu.
 
-- **Catalog:** catalog.json
-- **Tổng số file:** 33 WebP (4.89 MB)
+| Gói | Phim | Dài | Dung lượng | SHA-256 |
+| --- | --- | --- | --- | --- |
+| `vao-phong/vip-cuuvi.pack` | Huyền Bí · Hậu Duệ Cửu Vĩ | 25 giây | 47.728.931 byte | `df51ea92cf08d8729b7588f4f3076ce6ae7ee08469c03a9b327aa3904c9d609e` |
+| `vao-phong/vip-vankiem.pack` | Kiếm Tôn · Vạn Kiếm Quy Chủ | 25 giây | 45.996.148 byte | `f846d08b5fa5610bcd7ed074b6b6c4817ab246d5eef0b65fea7261e8bbaa5e5a` |
+
+Mỗi gói là phim MP4, nhạc MP3 và khung avatar WebP nối liền nhau. Vị trí từng phần nằm trong `sinh-nhat/vip-index.json` của tool.
+Thẻ phiên bản đang dùng: `vip-v1`.
