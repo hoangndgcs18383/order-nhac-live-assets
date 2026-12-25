@@ -11,6 +11,7 @@ Kho phim chào VIP vào phòng của Order Nhac LIVE. Tool tự tải gói còn 
 | `vao-phong/vip-kimlong.pack` | Kim Long · Vượt Long Môn | 15 giây | 12.123.271 byte | `89bffd3f32045db04183cbda9a9d179b1c9e4d48ef467d317b7986942dde7f69` |
 | `vao-phong/vip-hoaphuong.pack` | Hỏa Phượng · Niết Bàn (nửa màn hình) | 15 giây | 13.173.397 byte | `4f31cb0d6bdef9702ed87d77e2173d40b370d50eeb53f386ec90cd8fceb0eaec` |
 | `vao-phong/vip-thanloc.pack` | Thần Lộc · Cửu Sắc (nửa màn hình) | 15 giây | 12.825.798 byte | `c0f8bb4a38cb462592d8082cbd44893378271b612c917bfccc36e8842798ee0d` |
+| `vao-phong/vip-devuong.pack` | Hắc Long · Đế Vương Giá Lâm | 19 giây | 16.709.043 byte | `de1016d7e7cc7eaae708a08913a0a308ec799a53f45c30cd915b6aef71813f11` |
 
 Mỗi gói là phim MP4, nhạc MP3 và khung avatar WebP nối liền nhau. Vị trí từng phần nằm trong `sinh-nhat/vip-index.json` của tool.
-Thẻ phiên bản đang dùng: `vip-v6` (phim nén nhẹ, kèm nhạc). Các thẻ `vip-v2`, `vip-v3`, `vip-v4`, `vip-v5` giữ nguyên cho máy chưa cập nhật.
+Thẻ phiên bản đang dùng: `vip-v7` (phim nén nhẹ, kèm nhạc). Các thẻ `vip-v2`, `vip-v3`, `vip-v4`, `vip-v5`, `vip-v6` giữ nguyên cho máy chưa cập nhật.
